@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Morgan Valley Marathon | Marathons | Fitness | Personal Projects | Kevin Roberts</title>
+  <link rel="stylesheet" href="/styles.css?v=compact-nav" />
+  <style>
+    .marathon-map { margin: 1rem 0; max-width: 360px; }
+    .marathon-map object { display: block; width: 100%; height: auto; }
+    .marathon-media video { display: block; width: 100%; border-radius: 12px; }
+  </style>
+</head>
+<body>
+  <header class="site-header" aria-label="Site header with name and navigation">
+    <div class="header-bg" aria-hidden="true"></div>
+    <div class="header-inner">
+      <div class="left">
+        <img src="/assets/profile_pic.png" alt="Profile photo of Kevin Roberts" class="avatar" />
+      </div>
+      <div class="right">
+        <a class="glow site-name" href="/">Kevin Roberts</a>
+        <p class="subtitle">Applied Mathematics • Axon Modeling • Software Engineering</p>
+
+        <nav class="nav" aria-label="Main navigation">
+          <a href="/about/" class="nav-link">About</a>
+          <a href="/projects/" class="nav-link">Academia Projects</a>
+          <a href="/personal-projects/" class="nav-link is-active">Personal Projects</a>
+          <a href="/career/" class="nav-link">Career</a>
+          <a href="/contact/" class="nav-link">Contact</a>
+          <button id="theme-toggle" class="toggle" aria-label="Toggle dark mode" title="Toggle theme">
+            <span class="toggle-icon">☾</span>
+          </button>
+        </nav>
+      </div>
+    </div>
+
+    <!-- Decorative math particles -->
+    <div id="math-field" aria-hidden="true"></div>
+  </header>
+
+  <main>
+    <div class="section">
+      <nav class="subnav" aria-label="Personal Projects pages">
+        <a href="/personal-projects/" class="subnav-link">Overview</a>
+        <a href="/personal-projects/music/" class="subnav-link">Music</a>
+        <a href="/personal-projects/athletics/" class="subnav-link is-active">Fitness</a>
+        <a href="/personal-projects/writing/" class="subnav-link">Writing</a>
+        <a href="/personal-projects/reading/" class="subnav-link">Reading</a>
+        <a href="/personal-projects/birding/" class="subnav-link">Birding</a>
+        <a href="/personal-projects/cooking/" class="subnav-link">Cooking</a>
+        <a href="/personal-projects/other/" class="subnav-link">Other</a>
+      </nav>
+      <nav class="subnav" aria-label="Fitness pages">
+        <a href="/personal-projects/athletics/ultra-marathons/" class="subnav-link">Ultra Marathons</a>
+        <a href="/personal-projects/athletics/marathons/" class="subnav-link is-active">Marathons</a>
+        <a href="/personal-projects/athletics/half-marathons/" class="subnav-link">Half Marathons</a>
+        <a href="/personal-projects/athletics/spartans/" class="subnav-link">Spartans</a>
+        <a href="/personal-projects/athletics/tournaments/" class="subnav-link">Tournaments</a>
+        <a href="/personal-projects/athletics/other/" class="subnav-link">Other</a>
+      </nav>
+      <h1>Morgan Valley Marathon</h1>
+      <nav class="subnav race-navigation" aria-label="Marathon navigation">
+        <div class="race-adjacent-links">
+            <a class="subnav-link" rel="prev" href="/personal-projects/athletics/marathons/deseret-news/">Previous Marathon</a>
+            <a class="subnav-link" rel="next" href="/personal-projects/athletics/marathons/top-of-utah/">Next Marathon</a>
+        </div>
+        <a class="subnav-link race-map-link" href="/personal-projects/athletics/marathons/">Back to Map</a>
+      </nav>
+      <div class="race-details-layout">
+        <section>
+          <h2>Location</h2>
+          <img class="race-state-map" src="/assets/marathons/morgan-valley/state-map.svg" alt="Utah with a yellow marker at Morgan" />
+          <p class="race-location">Morgan, Utah · <time datetime="2024-06-22">June 22, 2024</time></p>
+          <h2>Race Keepsakes</h2>
+          <img class="race-photo race-photo-keepsake" src="/assets/marathons/morgan-valley/1.jpg" alt="Morgan Valley race bib and medal" width="1600" height="1200" loading="lazy" style="transform: rotate(180deg);" />
+        </section>
+        <section>
+          <h2>Photos</h2>
+          <p class="placeholder">Photos coming soon.</p>
+        </section>
+        <section class="marathon-media">
+          <h2>Video</h2>
+          <video controls playsinline preload="metadata" aria-label="Morgan Valley Marathon video">
+            <source src="/assets/marathons/morgan-valley/race.mp4" type="video/mp4" />
+            <a href="/assets/marathons/morgan-valley/race.mp4">Download the race video</a>
+          </video>
+        </section>
+      </div>
+      <section class="race-timeline" aria-labelledby="race-timeline-title">
+        <h2 id="race-timeline-title">Race timeline</h2>
+        <p class="race-timeline-label" aria-hidden="true">Morgan Valley Marathon · June 22, 2024</p>
+        <div class="race-track">
+          <span class="race-year" aria-hidden="true" style="--position: 0.00%">2018</span>
+          <span class="race-year" aria-hidden="true" style="--position: 24.98%">2020</span>
+          <span class="race-year" aria-hidden="true" style="--position: 50.00%">2022</span>
+          <span class="race-year" aria-hidden="true" style="--position: 74.98%">2024</span>
+          <span class="race-year" aria-hidden="true" style="--position: 87.51%">2025</span>
+          <a class="race-marker" style="--position: 6.98%; width: 4%;" href="/personal-projects/athletics/marathons/deseret-news/" data-state="deseret-news" aria-label="Deseret News Marathon, July 24, 2018"><span>Deseret News Marathon · <time datetime="2018-07-24">July 24, 2018</time></span></a>
+          <a class="race-marker" style="--position: 80.90%; width: 4%;" href="/personal-projects/athletics/marathons/morgan-valley/" data-state="morgan-valley" aria-label="Morgan Valley Marathon, June 22, 2024" aria-current="page"><span>Morgan Valley Marathon · <time datetime="2024-06-22">June 22, 2024</time></span></a>
+          <a class="race-marker" style="--position: 84.02%; width: 4%;" href="/personal-projects/athletics/marathons/top-of-utah/" data-state="top-of-utah" aria-label="Top of Utah Marathon, September 21, 2024"><span>Top of Utah Marathon · <time datetime="2024-09-21">September 21, 2024</time></span></a>
+          <a class="race-marker" style="--position: 96.95%; width: 4%;" href="/personal-projects/athletics/marathons/st-george/" data-state="st-george" aria-label="St. George Marathon, October 4, 2025"><span>St. George Marathon · <time datetime="2025-10-04">October 4, 2025</time></span></a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <small>© Kevin Roberts</small>
+  </footer>
+
+  <script src="/script.js"></script>
+  <script src="/assets/half-marathon-timeline.js"></script>
+</body>
+</html>
