@@ -8,7 +8,11 @@
   <style>
     .marathon-map { margin: 1rem 0; max-width: 360px; }
     .marathon-map object { display: block; width: 100%; height: auto; }
-    .marathon-media video { display: block; width: 100%; border-radius: 12px; }
+    @media (min-width: 700px) {
+      .race-details-layout { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); }
+    }
+    .marathon-media video { display: block; width: 100%; max-width: 440px; border-radius: 12px; }
+    .marathon-media .race-photo-gallery + video { margin-top: 1rem; }
   </style>
 </head>
 <body>
@@ -74,15 +78,11 @@
           <h2>Race Keepsakes</h2>
           <img class="race-photo race-photo-keepsake" src="/assets/marathons/deseret-news/1.jpg" alt="Deseret News Marathon finisher medal" width="1200" height="1600" loading="lazy" style="transform: rotate(90deg);" />
         </section>
-        <section>
-          <h2>Photos</h2>
+        <section class="marathon-media">
+          <h2>Media</h2>
           <div class="race-photo-gallery">
             <img class="race-photo" src="/assets/marathons/deseret-news/2.jpg" alt="Runner with a supporter holding a Go Kevin Go sign" width="920" height="1600" loading="lazy" />
           </div>
-        </section>
-        <section class="marathon-media">
-          <h2>Video</h2>
-          <p class="race-video-placeholder">Video coming soon.</p>
         </section>
       </div>
       <section class="race-timeline" aria-labelledby="race-timeline-title">

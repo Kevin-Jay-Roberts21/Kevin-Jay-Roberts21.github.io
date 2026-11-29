@@ -8,7 +8,11 @@
   <style>
     .marathon-map { margin: 1rem 0; max-width: 360px; }
     .marathon-map object { display: block; width: 100%; height: auto; }
-    .marathon-media video { display: block; width: 100%; border-radius: 12px; }
+    @media (min-width: 700px) {
+      .race-details-layout { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); }
+    }
+    .marathon-media video { display: block; width: 100%; max-width: 440px; border-radius: 12px; }
+    .marathon-media .race-photo-gallery + video { margin-top: 1rem; }
   </style>
 </head>
 <body>
@@ -75,12 +79,8 @@
           <h2>Race Keepsakes</h2>
           <img class="race-photo race-photo-keepsake" src="/assets/marathons/morgan-valley/1.jpg" alt="Morgan Valley race bib and medal" width="1600" height="1200" loading="lazy" style="transform: rotate(180deg);" />
         </section>
-        <section>
-          <h2>Photos</h2>
-          <p class="placeholder">Photos coming soon.</p>
-        </section>
         <section class="marathon-media">
-          <h2>Video</h2>
+          <h2>Media</h2>
           <video controls playsinline preload="metadata" aria-label="Morgan Valley Marathon video">
             <source src="/assets/marathons/morgan-valley/race.mp4" type="video/mp4" />
             <a href="/assets/marathons/morgan-valley/race.mp4">Download the race video</a>

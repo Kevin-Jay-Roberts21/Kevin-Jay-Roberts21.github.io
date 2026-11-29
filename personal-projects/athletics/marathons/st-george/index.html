@@ -8,7 +8,11 @@
   <style>
     .marathon-map { margin: 1rem 0; max-width: 360px; }
     .marathon-map object { display: block; width: 100%; height: auto; }
-    .marathon-media video { display: block; width: 100%; border-radius: 12px; }
+    @media (min-width: 700px) {
+      .race-details-layout { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); }
+    }
+    .marathon-media video { display: block; width: 100%; max-width: 440px; border-radius: 12px; }
+    .marathon-media .race-photo-gallery + video { margin-top: 1rem; }
   </style>
 </head>
 <body>
@@ -74,14 +78,11 @@
           <h2>Race Keepsakes</h2>
           <img class="race-photo race-photo-keepsake" src="/assets/marathons/st-george/1.jpg" alt="St. George Marathon race bib and medal" width="1600" height="1200" loading="lazy" style="transform: rotate(180deg);" />
         </section>
-        <section>
-          <h2>Photos</h2>
+        <section class="marathon-media">
+          <h2>Media</h2>
           <div class="race-photo-gallery">
             <img class="race-photo" src="/assets/marathons/st-george/2.jpg" alt="Two runners wearing medals after the St. George Marathon" width="1200" height="1600" loading="lazy" />
           </div>
-        </section>
-        <section class="marathon-media">
-          <h2>Video</h2>
           <video controls playsinline preload="metadata" aria-label="St. George Marathon video">
             <source src="/assets/marathons/st-george/race.mp4" type="video/mp4" />
             <a href="/assets/marathons/st-george/race.mp4">Download the race video</a>
