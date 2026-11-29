@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rim2Rim2Rim | Ultra Marathons | Fitness | Personal Projects | Kevin Roberts</title>
+  <link rel="stylesheet" href="/styles.css?v=compact-nav" />
+  <style>
+    @media (min-width: 700px) {
+      .race-details-layout { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); }
+    }
+    .ultra-distance { font-size: 1.25rem; margin: .5rem 0 1rem; }
+  </style>
+</head>
+<body>
+  <header class="site-header" aria-label="Site header with name and navigation">
+    <div class="header-bg" aria-hidden="true"></div>
+    <div class="header-inner">
+      <div class="left">
+        <img src="/assets/profile_pic.png" alt="Profile photo of Kevin Roberts" class="avatar" />
+      </div>
+      <div class="right">
+        <a class="glow site-name" href="/">Kevin Roberts</a>
+        <p class="subtitle">Applied Mathematics • Axon Modeling • Software Engineering</p>
+
+        <nav class="nav" aria-label="Main navigation">
+          <a href="/about/" class="nav-link">About</a>
+          <a href="/projects/" class="nav-link">Academia Projects</a>
+          <a href="/personal-projects/" class="nav-link is-active">Personal Projects</a>
+          <a href="/career/" class="nav-link">Career</a>
+          <a href="/contact/" class="nav-link">Contact</a>
+          <button id="theme-toggle" class="toggle" aria-label="Toggle dark mode" title="Toggle theme">
+            <span class="toggle-icon">☾</span>
+          </button>
+        </nav>
+      </div>
+    </div>
+
+    <!-- Decorative math particles -->
+    <div id="math-field" aria-hidden="true"></div>
+  </header>
+
+  <main>
+    <div class="section">
+      <nav class="subnav" aria-label="Personal Projects pages">
+        <a href="/personal-projects/" class="subnav-link">Overview</a>
+        <a href="/personal-projects/music/" class="subnav-link">Music</a>
+        <a href="/personal-projects/athletics/" class="subnav-link is-active">Fitness</a>
+        <a href="/personal-projects/writing/" class="subnav-link">Writing</a>
+        <a href="/personal-projects/reading/" class="subnav-link">Reading</a>
+        <a href="/personal-projects/birding/" class="subnav-link">Birding</a>
+        <a href="/personal-projects/cooking/" class="subnav-link">Cooking</a>
+        <a href="/personal-projects/other/" class="subnav-link">Other</a>
+      </nav>
+      <nav class="subnav" aria-label="Fitness pages">
+        <a href="/personal-projects/athletics/ultra-marathons/" class="subnav-link is-active">Ultra Marathons</a>
+        <a href="/personal-projects/athletics/marathons/" class="subnav-link">Marathons</a>
+        <a href="/personal-projects/athletics/half-marathons/" class="subnav-link">Half Marathons</a>
+        <a href="/personal-projects/athletics/spartans/" class="subnav-link">Spartans</a>
+        <a href="/personal-projects/athletics/tournaments/" class="subnav-link">Tournaments</a>
+        <a href="/personal-projects/athletics/other/" class="subnav-link">Other</a>
+      </nav>
+      <h1>Rim2Rim2Rim</h1>
+      <nav class="subnav race-navigation" aria-label="Ultra marathon navigation">
+        <div class="race-adjacent-links">
+          <a class="subnav-link" rel="prev" href="/personal-projects/athletics/ultra-marathons/zion/">Previous Ultra</a>
+        </div>
+        <a class="subnav-link race-map-link" href="/personal-projects/athletics/ultra-marathons/">Back to Ultra Marathons</a>
+      </nav>
+      <div class="race-details-layout">
+        <section>
+          <h2>Location</h2>
+          <p class="race-location">Grand Canyon, Arizona</p>
+          <p class="ultra-distance"><strong>50 miles</strong></p>
+          <h2>Notes</h2>
+          <p class="placeholder">Notes coming soon.</p>
+          <h2>Race Keepsakes</h2>
+          <p class="placeholder">Keepsake photo coming soon.</p>
+        </section>
+        <section class="marathon-media">
+          <h2>Media</h2>
+          <p class="placeholder">Photos and videos coming soon.</p>
+        </section>
+      </div>
+      <section class="race-timeline" aria-labelledby="race-timeline-title">
+        <h2 id="race-timeline-title">Race timeline</h2>
+        <p class="race-timeline-label" aria-hidden="true">Hover over or focus the marker to see the race date.</p>
+        <div class="race-track">
+          <span class="race-year" style="--position: 0%;" aria-hidden="true">2021</span>
+          <a class="race-marker" style="--position: 27.12%; width: 2rem;" href="/personal-projects/athletics/ultra-marathons/zion/" data-state="zion" aria-label="Zion Ultra Half Marathon, April 10, 2021"><span>Zion Ultra Half Marathon · <time datetime="2021-04-10">April 10, 2021</time></span></a>
+        </div>
+        <p><a href="/personal-projects/athletics/ultra-marathons/rim2rim2rim/" aria-current="page">Rim2Rim2Rim</a> · Date to be added</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <small>© Kevin Roberts</small>
+  </footer>
+
+  <script src="/script.js"></script>
+  <script src="/assets/half-marathon-timeline.js"></script>
+</body>
+</html>
