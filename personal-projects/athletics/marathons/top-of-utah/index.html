@@ -13,20 +13,24 @@
     }
     .marathon-gallery {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr));
       gap: 1rem;
       align-items: start;
     }
     .marathon-gallery > :only-child { max-width: min(100%, 300px); }
     .marathon-gallery img, .marathon-gallery video {
       display: block;
-      width: 100%;
+      width: auto;
+      max-width: 100%;
       max-height: 320px;
       height: auto;
-      object-fit: contain;
-      object-position: top left;
       border-radius: 12px;
     }
+    .marathon-gallery video {
+      width: min(100%, calc(320px * 406 / 720));
+      aspect-ratio: 406 / 720;
+    }
+    .marathon-route { justify-self: start; }
   </style>
 </head>
 <body>
@@ -96,6 +100,9 @@
         <section class="marathon-media">
           <h2>Media</h2>
           <div class="marathon-gallery">
+            <a class="marathon-route" href="/assets/marathons/top-of-utah/route.jpg">
+              <img src="/assets/marathons/top-of-utah/route.jpg" alt="Top of Utah Marathon route and activity statistics" width="601" height="1067" loading="lazy" />
+            </a>
             <img class="race-photo" src="/assets/marathons/top-of-utah/2.jpg" alt="Runner standing in downtown Logan" width="768" height="1024" loading="lazy" />
             <img class="race-photo" src="/assets/marathons/top-of-utah/3.jpg" alt="Runner approaching the finish at the Top of Utah Marathon" width="1220" height="1600" loading="lazy" />
           </div>
