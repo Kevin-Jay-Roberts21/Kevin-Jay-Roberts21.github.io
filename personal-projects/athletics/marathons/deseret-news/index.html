@@ -11,8 +11,22 @@
     @media (min-width: 700px) {
       .race-details-layout { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); }
     }
-    .marathon-media video { display: block; width: 100%; max-width: 440px; border-radius: 12px; }
-    .marathon-media .race-photo-gallery + video { margin-top: 1rem; }
+    .marathon-gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+      gap: 1rem;
+      align-items: start;
+    }
+    .marathon-gallery > :only-child { max-width: min(100%, 300px); }
+    .marathon-gallery img, .marathon-gallery video {
+      display: block;
+      width: 100%;
+      max-height: 320px;
+      height: auto;
+      object-fit: contain;
+      object-position: top left;
+      border-radius: 12px;
+    }
     .deseret-keepsake {
       position: relative;
       width: min(75%, 220px);
@@ -94,7 +108,7 @@
         </section>
         <section class="marathon-media">
           <h2>Media</h2>
-          <div class="race-photo-gallery">
+          <div class="marathon-gallery">
             <img class="race-photo" src="/assets/marathons/deseret-news/2.jpg" alt="Runner with a supporter holding a Go Kevin Go sign" width="920" height="1600" loading="lazy" />
           </div>
         </section>

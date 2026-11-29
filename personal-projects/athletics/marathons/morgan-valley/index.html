@@ -11,8 +11,22 @@
     @media (min-width: 700px) {
       .race-details-layout { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); }
     }
-    .marathon-media video { display: block; width: 100%; max-width: 440px; border-radius: 12px; }
-    .marathon-media .race-photo-gallery + video { margin-top: 1rem; }
+    .marathon-gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+      gap: 1rem;
+      align-items: start;
+    }
+    .marathon-gallery > :only-child { max-width: min(100%, 300px); }
+    .marathon-gallery img, .marathon-gallery video {
+      display: block;
+      width: 100%;
+      max-height: 320px;
+      height: auto;
+      object-fit: contain;
+      object-position: top left;
+      border-radius: 12px;
+    }
   </style>
 </head>
 <body>
@@ -81,10 +95,12 @@
         </section>
         <section class="marathon-media">
           <h2>Media</h2>
-          <video controls playsinline preload="metadata" aria-label="Morgan Valley Marathon video">
-            <source src="/assets/marathons/morgan-valley/race.mp4" type="video/mp4" />
-            <a href="/assets/marathons/morgan-valley/race.mp4">Download the race video</a>
-          </video>
+          <div class="marathon-gallery">
+            <video controls playsinline preload="metadata" aria-label="Morgan Valley Marathon video">
+              <source src="/assets/marathons/morgan-valley/race.mp4" type="video/mp4" />
+              <a href="/assets/marathons/morgan-valley/race.mp4">Download the race video</a>
+            </video>
+          </div>
         </section>
       </div>
       <section class="race-timeline" aria-labelledby="race-timeline-title">
