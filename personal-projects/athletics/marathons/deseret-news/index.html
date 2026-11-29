@@ -13,6 +13,18 @@
     }
     .marathon-media video { display: block; width: 100%; max-width: 440px; border-radius: 12px; }
     .marathon-media .race-photo-gallery + video { margin-top: 1rem; }
+    .deseret-keepsake {
+      position: relative;
+      width: min(75%, 220px);
+      aspect-ratio: 4 / 3;
+    }
+    .deseret-keepsake .race-photo {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 75%;
+      transform: translate(-50%, -50%) rotate(90deg);
+    }
   </style>
 </head>
 <body>
@@ -76,7 +88,9 @@
           <img class="race-state-map" src="/assets/marathons/deseret-news/state-map.svg" alt="Utah with a yellow marker at Salt Lake City" />
           <p class="race-location">Salt Lake City, Utah · <time datetime="2018-07-24">July 24, 2018</time></p>
           <h2>Race Keepsakes</h2>
-          <img class="race-photo race-photo-keepsake" src="/assets/marathons/deseret-news/1.jpg" alt="Deseret News Marathon finisher medal" width="1200" height="1600" loading="lazy" style="transform: rotate(90deg);" />
+          <div class="deseret-keepsake">
+            <img class="race-photo" src="/assets/marathons/deseret-news/1.jpg" alt="Deseret News Marathon finisher medal" width="1200" height="1600" loading="lazy" />
+          </div>
         </section>
         <section class="marathon-media">
           <h2>Media</h2>
