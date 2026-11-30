@@ -6,9 +6,19 @@
   <title>Marathons | Fitness | Personal Projects | Kevin Roberts</title>
   <link rel="stylesheet" href="/styles.css?v=compact-nav" />
   <style>
-    .marathon-map { margin: 1rem 0; max-width: 360px; }
+    .marathon-overview {
+      display: grid;
+      grid-template-columns: minmax(0, 360px) minmax(0, 1fr);
+      align-items: start;
+      gap: 1.5rem;
+      margin: 1rem 0;
+    }
+    .marathon-map { margin: 0; max-width: 360px; }
+    .marathon-overview .page-links { margin: 0; }
+    @media (max-width: 640px) {
+      .marathon-overview { grid-template-columns: minmax(0, 1fr); }
+    }
     .marathon-map object { display: block; width: 100%; height: auto; }
-    .marathon-media video { display: block; width: 100%; border-radius: 12px; }
   </style>
 </head>
 <body>
@@ -60,10 +70,18 @@
         <a href="/personal-projects/athletics/other/" class="subnav-link">Other</a>
       </nav>
       <h1>Marathons</h1>
-      <figure class="states-map marathon-map">
-        <figcaption>Select a yellow dot to see race details.</figcaption>
-        <object type="image/svg+xml" data="/assets/utah-marathon-map.svg?v=race-links" width="115" height="141" aria-label="Utah map with four linked marathon locations"></object>
-      </figure>
+      <div class="marathon-overview">
+        <figure class="states-map marathon-map">
+          <figcaption>Select a yellow dot to see race details.</figcaption>
+          <object type="image/svg+xml" data="/assets/utah-marathon-map.svg?v=race-links" width="115" height="141" aria-label="Utah map with four linked marathon locations"></object>
+        </figure>
+        <ul class="page-links" aria-label="Marathon races">
+          <li><a href="/personal-projects/athletics/marathons/deseret-news/">Deseret News Marathon <span class="career-employer">Salt Lake City · <time datetime="2018-07-24">July 24, 2018</time></span></a></li>
+          <li><a href="/personal-projects/athletics/marathons/morgan-valley/">Morgan Valley Marathon <span class="career-employer">Morgan · <time datetime="2024-06-22">June 22, 2024</time></span></a></li>
+          <li><a href="/personal-projects/athletics/marathons/top-of-utah/">Top of Utah Marathon <span class="career-employer">Logan · <time datetime="2024-09-21">September 21, 2024</time></span></a></li>
+          <li><a href="/personal-projects/athletics/marathons/st-george/">St. George Marathon <span class="career-employer">St. George · <time datetime="2025-10-04">October 4, 2025</time></span></a></li>
+        </ul>
+      </div>
       <section class="race-timeline" aria-labelledby="race-timeline-title">
         <h2 id="race-timeline-title">Race timeline</h2>
         <p class="race-timeline-label" aria-hidden="true">Hover over or focus a marker to see the race and date.</p>
@@ -79,12 +97,6 @@
           <a class="race-marker" style="--position: 96.95%; width: 4%;" href="/personal-projects/athletics/marathons/st-george/" data-state="st-george" aria-label="St. George Marathon, October 4, 2025"><span>St. George Marathon · <time datetime="2025-10-04">October 4, 2025</time></span></a>
         </div>
       </section>
-      <ul>
-        <li><a href="/personal-projects/athletics/marathons/deseret-news/"><strong>Deseret News Marathon</strong></a> · Salt Lake City · <time datetime="2018-07-24">July 24, 2018</time></li>
-        <li><a href="/personal-projects/athletics/marathons/morgan-valley/"><strong>Morgan Valley Marathon</strong></a> · Morgan · <time datetime="2024-06-22">June 22, 2024</time></li>
-        <li><a href="/personal-projects/athletics/marathons/top-of-utah/"><strong>Top of Utah Marathon</strong></a> · Logan · <time datetime="2024-09-21">September 21, 2024</time></li>
-        <li><a href="/personal-projects/athletics/marathons/st-george/"><strong>St. George Marathon</strong></a> · St. George · <time datetime="2025-10-04">October 4, 2025</time></li>
-      </ul>
     </div>
   </main>
 
