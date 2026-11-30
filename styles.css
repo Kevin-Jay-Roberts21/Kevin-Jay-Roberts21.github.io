@@ -493,3 +493,22 @@ a{ color: inherit; }
   transform: translateY(-18.875%);
   border-radius: 0;
 }
+
+.ultra-media-gallery{
+  columns: 11rem 3;
+  column-gap: .85rem;
+}
+.ultra-media-gallery > *{
+  display: block;
+  break-inside: avoid;
+  margin: 0 0 .85rem;
+}
+.ultra-media-gallery img,
+.ultra-media-gallery video{
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 300px;
+  border-radius: 12px;
+}
