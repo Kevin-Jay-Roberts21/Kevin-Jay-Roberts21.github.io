@@ -73,7 +73,6 @@ html, body{
 .avatar:hover{ transform: translateY(-2px) rotate(-2deg); outline-color: var(--ring); }
 h1{ margin: 0; font-size: clamp(1.8rem, 2.5vw + 1rem, 3rem); letter-spacing: .5px; }
 .glow{ text-shadow: 0 0 18px rgba(135,206,250,.35); }
-.subtitle{ margin: .25rem 0 1rem; color: var(--muted); }
 
 .nav{
   display: flex;
@@ -171,24 +170,6 @@ h2{ font-size: clamp(1.2rem, 1.2vw + .9rem, 2rem); margin: 0 0 1rem; }
 /* ==== Fancy tilt (subtle) ==== */
 .tilt{ transform-style: preserve-3d; }
 .tilt:hover{ transform: translateY(-2px) rotateX(1deg) rotateY(-1deg); }
-
-/* ==== Math particles ==== */
-#math-field{
-  position: absolute; inset: 0; pointer-events: none;
-}
-.math{
-  position: absolute;
-  font-weight: 700;
-  opacity: .13;
-  filter: blur(.4px);
-  user-select: none;
-  animation: float 14s linear infinite;
-  white-space: pre;
-}
-@keyframes float{
-  0%{ transform: translateY(0) rotate(0); }
-  100%{ transform: translateY(-120vh) rotate(30deg); }
-}
 
 /* Small tweaks */
 a{ color: inherit; }

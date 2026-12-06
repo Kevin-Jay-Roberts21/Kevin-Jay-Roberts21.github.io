@@ -46,35 +46,9 @@ const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').match
   });
 })();
 
-// Decorative math particles in header
-(function mathParticles(){
-  const field = document.getElementById('math-field');
-  if(!field || reduceMotion) return;
-  const glyphs = ['∇', 'Δ', 'Σ', 'π', 'λ', 'μ', 'Vₘ', 'V₍my₎', 'Cₘ', 'Rᵢ', 'rₚₙ'];
-  const count = 18;
-  const frag = document.createDocumentFragment();
-  for(let i=0;i<count;i++){
-    const s = document.createElement('span');
-    s.className = 'math';
-    s.textContent = glyphs[i % glyphs.length];
-    const startX = Math.random()*100;
-    const size = 16 + Math.random()*28;
-    const duration = 12 + Math.random()*10;
-    const delay = -Math.random()*duration;
-    s.style.left = startX+'%';
-    s.style.bottom = (-10 - Math.random()*30)+'vh';
-    s.style.fontSize = size+'px';
-    s.style.animationDuration = duration+'s';
-    s.style.animationDelay = delay+'s';
-    s.style.opacity = (0.07 + Math.random()*0.14).toFixed(2);
-    frag.appendChild(s);
-  }
-  field.appendChild(frag);
-})();
-
 // Keep previously shared section links working.
 if (window.location.pathname === '/') {
   const section = window.location.hash.slice(1);
-  const sections = ['about', 'projects', 'personal-projects', 'career', 'contact'];
+  const sections = ['about', 'projects', 'personal-projects', 'career', 'current-goals', 'contact'];
   if (sections.includes(section)) window.location.replace(`/${section}/`);
 }
