@@ -5,7 +5,7 @@
     section: list.closest('section'),
     books: [...list.children].map(card => ({
       card,
-      title: card.textContent.toLowerCase(),
+      searchText: [card.textContent, card.dataset.author].join(" ").toLowerCase(),
     })),
   }));
 
@@ -14,8 +14,8 @@
     let matches = 0;
     for (const { section, books } of shelves) {
       let shelfMatches = 0;
-      for (const { card, title } of books) {
-        const visible = terms.every(term => title.includes(term));
+      for (const { card, searchText } of books) {
+        const visible = terms.every(term => searchText.includes(term));
         card.hidden = !visible;
         if (visible) shelfMatches++;
       }
