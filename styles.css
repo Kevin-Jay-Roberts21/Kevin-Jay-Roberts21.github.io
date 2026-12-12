@@ -525,3 +525,28 @@ a{ color: inherit; }
   border: 1px solid var(--ring);
   border-radius: 6px;
 }
+
+.book-search{
+  margin-block: 1rem 1.5rem;
+  max-width: 28rem;
+}
+.book-search label{
+  display: block;
+  font-weight: 600;
+  margin-bottom: .35rem;
+}
+.book-search input{
+  width: 100%;
+  padding: .65rem .8rem;
+  border: 1px solid var(--ring);
+  border-radius: 8px;
+  background: var(--card);
+  color: inherit;
+  font: inherit;
+}
+.book-search [role="status"]:not(:empty){
+  margin-top: .5rem;
+}
+.book-shelf li[hidden]{
+  display: none;
+}

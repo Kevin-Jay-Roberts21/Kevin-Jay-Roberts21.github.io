@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Reading | Personal Projects | Kevin Roberts</title>
-  <link rel="stylesheet" href="/styles.css?v=reading-shelves" />
+  <link rel="stylesheet" href="/styles.css?v=book-search" />
 </head>
 <body>
   <header class="site-header" aria-label="Site header with name and navigation">
@@ -43,9 +43,17 @@
         <a href="/personal-projects/cooking/" class="subnav-link">Cooking</a>
       </nav>
       <h1>Reading</h1>
+      <div class="book-search" role="search" aria-label="Reading shelves" hidden>
+        <label for="book-search">Search books</label>
+        <input type="search" id="book-search" placeholder="Search by title" />
+        <p class="placeholder" id="book-search-status" role="status"></p>
+      </div>
       <section aria-labelledby="currently-reading">
         <h2 id="currently-reading">Currently Reading</h2>
-        <p class="placeholder">No books currently listed.</p>
+        <ul class="book-shelf">
+          <li><img src="/assets/reading/covers/23719305.jpg" width="298" height="450" alt="" loading="lazy" /><span>How Emotions are Made</span></li>
+          <li><img src="/assets/reading/covers/58340994.jpg" width="258" height="400" alt="" loading="lazy" /><span>The Genesis Machine</span></li>
+        </ul>
       </section>
 
       <section aria-labelledby="books-read">
@@ -165,5 +173,6 @@
   </footer>
 
   <script src="/script.js"></script>
+  <script src="/assets/book-search.js"></script>
 </body>
 </html>
