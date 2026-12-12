@@ -496,3 +496,32 @@ a{ color: inherit; }
   max-height: 300px;
   border-radius: 12px;
 }
+
+.book-shelf{
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(115px, 1fr));
+  gap: 1.25rem;
+  list-style: none;
+  padding: 0;
+}
+.book-shelf li{
+  display: grid;
+  align-content: start;
+  justify-items: center;
+  gap: .5rem;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+.book-shelf img,
+.book-cover-placeholder{
+  width: 100%;
+  max-width: 105px;
+  height: 155px;
+  object-fit: contain;
+  object-position: bottom;
+}
+.book-cover-placeholder{
+  background: var(--card);
+  border: 1px solid var(--ring);
+  border-radius: 6px;
+}
