@@ -513,6 +513,23 @@ a{ color: inherit; }
   overflow-wrap: anywhere;
 }
 .book-shelf img,
+.novel-synopsis {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 220px);
+  gap: 24px;
+  align-items: start;
+}
+.novel-synopsis img {
+  width: 100%;
+  max-width: 220px;
+  height: auto;
+}
+@media (max-width: 600px) {
+  .novel-synopsis {
+    grid-template-columns: 1fr;
+  }
+}
+
 .book-cover-placeholder{
   width: 100%;
   max-width: 105px;
