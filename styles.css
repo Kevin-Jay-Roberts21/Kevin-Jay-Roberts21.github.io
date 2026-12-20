@@ -548,6 +548,13 @@ a{ color: inherit; }
   background: var(--brand-2);
 }
 
+.book-shelf li > a {
+  display: grid;
+  justify-items: center;
+  gap: .5rem;
+  width: 100%;
+  min-width: 0;
+}
 .book-shelf img,
 .book-cover-placeholder{
   width: 100%;
