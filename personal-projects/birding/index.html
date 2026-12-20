@@ -48,10 +48,341 @@
         <div class="book-search" role="search" aria-label="Bird sightings">
           <label for="bird-search">Search birds</label>
           <input type="search" id="bird-search" placeholder="Search by bird name" />
-          <p class="placeholder" id="bird-search-status" role="status">Sightings coming soon.</p>
+          <p class="placeholder" id="bird-search-status" role="status"></p>
         </div>
         <ul id="bird-sightings" aria-label="Bird sightings">
-          <!-- Add one list item per species with a data-bird-name attribute and its dated locations. -->
+          <li data-bird-name="American Coot">
+            <strong>American Coot</strong>
+            <ul>
+              <li><time datetime="2026-04-04">Apr 4, 2026</time> · Dane County, WI</li>
+            </ul>
+          </li>
+          <li data-bird-name="American Crow">
+            <strong>American Crow</strong>
+            <ul>
+              <li><time datetime="2026-03-01">Mar 1, 2026</time> · Arapahoe County, CO</li>
+            </ul>
+          </li>
+          <li data-bird-name="American Dipper">
+            <strong>American Dipper</strong>
+            <ul>
+              <li><time datetime="2026-03-22">Mar 22, 2026</time> · Jefferson County, CO</li>
+            </ul>
+          </li>
+          <li data-bird-name="American Goldfinch">
+            <strong>American Goldfinch</strong>
+            <ul>
+              <li><time datetime="2026-04-11">Apr 11, 2026</time> · Dane County, WI</li>
+            </ul>
+          </li>
+          <li data-bird-name="American Robin">
+            <strong>American Robin</strong>
+            <ul>
+              <li><time datetime="2026-03-01">Mar 1, 2026</time> · Arapahoe County, CO</li>
+            </ul>
+          </li>
+          <li data-bird-name="Baltimore Oriole">
+            <strong>Baltimore Oriole</strong>
+            <ul>
+              <li><time datetime="2026-05-02">May 2, 2026</time> · Dane County, WI</li>
+            </ul>
+          </li>
+          <li data-bird-name="Barn Swallow">
+            <strong>Barn Swallow</strong>
+            <ul>
+              <li><time datetime="2026-09-10">Sep 10, 2026</time> · First Dam, Cache County, UT</li>
+            </ul>
+          </li>
+          <li data-bird-name="Black-billed Magpie">
+            <strong>Black-billed Magpie</strong>
+            <ul>
+              <li><time datetime="2026-02-09">Feb 9, 2026</time> · Arapahoe County, CO</li>
+            </ul>
+          </li>
+          <li data-bird-name="Black-capped Chickadee">
+            <strong>Black-capped Chickadee</strong>
+            <ul>
+              <li><time datetime="2026-02-14">Feb 14, 2026</time> · Jefferson County, CO</li>
+            </ul>
+          </li>
+          <li data-bird-name="Blue Jay">
+            <strong>Blue Jay</strong>
+            <ul>
+              <li><time datetime="2026-04-11">Apr 11, 2026</time> · Dane County, WI</li>
+            </ul>
+          </li>
+          <li data-bird-name="California Quail">
+            <strong>California Quail</strong>
+            <ul>
+              <li><time datetime="2026-03-27">Mar 27, 2026</time> · Tooele County, UT</li>
+            </ul>
+          </li>
+          <li data-bird-name="Canada Goose">
+            <strong>Canada Goose</strong>
+            <ul>
+              <li><time datetime="2026-02-09">Feb 9, 2026</time> · Arapahoe County, CO</li>
+            </ul>
+          </li>
+          <li data-bird-name="Cedar Waxwing">
+            <strong>Cedar Waxwing</strong>
+            <ul>
+              <li><time datetime="2026-05-25">May 25, 2026</time> · Dane County, WI</li>
+            </ul>
+          </li>
+          <li data-bird-name="Chimney Swift">
+            <strong>Chimney Swift</strong>
+            <ul>
+              <li><time datetime="2026-05-25">May 25, 2026</time> · Dane County, WI</li>
+            </ul>
+          </li>
+          <li data-bird-name="Common Grackle">
+            <strong>Common Grackle</strong>
+            <ul>
+              <li><time datetime="2026-05-21">May 21, 2026</time> · Dane County, WI</li>
+            </ul>
+          </li>
+          <li data-bird-name="Dark-eyed Junco">
+            <strong>Dark-eyed Junco</strong>
+            <ul>
+              <li><time datetime="2026-03-08">Mar 8, 2026</time> · Denver County, CO</li>
+            </ul>
+          </li>
+          <li data-bird-name="Downy Woodpecker">
+            <strong>Downy Woodpecker</strong>
+            <ul>
+              <li><time datetime="2026-04-11">Apr 11, 2026</time> · Dane County, WI</li>
+            </ul>
+          </li>
+          <li data-bird-name="Eastern Warbling Vireo">
+            <strong>Eastern Warbling Vireo</strong>
+            <ul>
+              <li><time datetime="2026-05-25">May 25, 2026</time> · Dane County, WI</li>
+            </ul>
+          </li>
+          <li data-bird-name="Eastern Wood-Pewee">
+            <strong>Eastern Wood-Pewee</strong>
+            <ul>
+              <li><time datetime="2026-05-24">May 24, 2026</time> · Dane County, WI</li>
+            </ul>
+          </li>
+          <li data-bird-name="Elegant Tern">
+            <strong>Elegant Tern</strong>
+            <ul>
+              <li><time datetime="2026-07-25">Jul 25, 2026</time> · Mission Point Park, San Diego County, CA</li>
+            </ul>
+          </li>
+          <li data-bird-name="European Starling">
+            <strong>European Starling</strong>
+            <ul>
+              <li><time datetime="2026-05-02">May 2, 2026</time> · Dane County, WI</li>
+              <li><time datetime="2026-03-07">Mar 7, 2026</time> · Arapahoe County, CO</li>
+            </ul>
+          </li>
+          <li data-bird-name="Golden-crowned Kinglet">
+            <strong>Golden-crowned Kinglet</strong>
+            <ul>
+              <li><time datetime="2026-04-04">Apr 4, 2026</time> · Dane County, WI</li>
+            </ul>
+          </li>
+          <li data-bird-name="Gray Catbird">
+            <strong>Gray Catbird</strong>
+            <ul>
+              <li><time datetime="2026-05-22">May 22, 2026</time> · Dane County, WI</li>
+            </ul>
+          </li>
+          <li data-bird-name="Hairy Woodpecker">
+            <strong>Hairy Woodpecker</strong>
+            <ul>
+              <li><time datetime="2026-09-07">Sep 7, 2026</time> · Dane County, WI</li>
+            </ul>
+          </li>
+          <li data-bird-name="House Finch">
+            <strong>House Finch</strong>
+            <ul>
+              <li><time datetime="2026-03-08">Mar 8, 2026</time> · Denver County, CO</li>
+            </ul>
+          </li>
+          <li data-bird-name="House Sparrow">
+            <strong>House Sparrow</strong>
+            <ul>
+              <li><time datetime="2026-03-26">Mar 26, 2026</time> · Tooele County, UT</li>
+            </ul>
+          </li>
+          <li data-bird-name="Indigo Bunting">
+            <strong>Indigo Bunting</strong>
+            <ul>
+              <li><time datetime="2026-05-24">May 24, 2026</time> · Dane County, WI</li>
+            </ul>
+          </li>
+          <li data-bird-name="Killdeer">
+            <strong>Killdeer</strong>
+            <ul>
+              <li><time datetime="2026-03-07">Mar 7, 2026</time> · Arapahoe County, CO</li>
+            </ul>
+          </li>
+          <li data-bird-name="Lesser Goldfinch">
+            <strong>Lesser Goldfinch</strong>
+            <ul>
+              <li><time datetime="2026-09-10">Sep 10, 2026</time> · King Nature Park, Cache County, UT</li>
+            </ul>
+          </li>
+          <li data-bird-name="Mallard">
+            <strong>Mallard</strong>
+            <ul>
+              <li><time datetime="2026-03-08">Mar 8, 2026</time> · Denver County, CO</li>
+            </ul>
+          </li>
+          <li data-bird-name="Mourning Dove">
+            <strong>Mourning Dove</strong>
+            <ul>
+              <li><time datetime="2026-04-03">Apr 3, 2026</time> · Dane County, WI</li>
+            </ul>
+          </li>
+          <li data-bird-name="Northern Cardinal">
+            <strong>Northern Cardinal</strong>
+            <ul>
+              <li><time datetime="2026-04-04">Apr 4, 2026</time> · Dane County, WI</li>
+            </ul>
+          </li>
+          <li data-bird-name="Northern Flicker">
+            <strong>Northern Flicker</strong>
+            <ul>
+              <li><time datetime="2026-03-08">Mar 8, 2026</time> · Denver County, CO</li>
+            </ul>
+          </li>
+          <li data-bird-name="Northern House Wren">
+            <strong>Northern House Wren</strong>
+            <ul>
+              <li><time datetime="2026-05-25">May 25, 2026</time> · Dane County, WI</li>
+            </ul>
+          </li>
+          <li data-bird-name="Northern Yellow Warbler">
+            <strong>Northern Yellow Warbler</strong>
+            <ul>
+              <li><time datetime="2026-05-24">May 24, 2026</time> · Dane County, WI</li>
+              <li><time datetime="2026-05-24">May 24, 2026</time> · Dane County, WI</li>
+              <li><time datetime="2026-05-24">May 24, 2026</time> · Dane County, WI</li>
+            </ul>
+          </li>
+          <li data-bird-name="Red-bellied Woodpecker">
+            <strong>Red-bellied Woodpecker</strong>
+            <ul>
+              <li><time datetime="2026-10-12">Oct 12, 2026</time> · Dane County, WI</li>
+              <li><time datetime="2026-04-11">Apr 11, 2026</time> · Dane County, WI</li>
+            </ul>
+          </li>
+          <li data-bird-name="Red-winged Blackbird">
+            <strong>Red-winged Blackbird</strong>
+            <ul>
+              <li><time datetime="2026-04-10">Apr 10, 2026</time> · Dane County, WI</li>
+              <li><time datetime="2026-02-15">Feb 15, 2026</time> · Arapahoe County, CO</li>
+            </ul>
+          </li>
+          <li data-bird-name="Ring-billed Gull">
+            <strong>Ring-billed Gull</strong>
+            <ul>
+              <li><time datetime="2026-08-22">Aug 22, 2026</time> · La Porte County, IN</li>
+            </ul>
+          </li>
+          <li data-bird-name="Rock Pigeon">
+            <strong>Rock Pigeon</strong>
+            <ul>
+              <li><time datetime="2026-03-21">Mar 21, 2026</time> · Denver County, CO</li>
+            </ul>
+          </li>
+          <li data-bird-name="Rose-breasted Grosbeak">
+            <strong>Rose-breasted Grosbeak</strong>
+            <ul>
+              <li><time datetime="2026-05-24">May 24, 2026</time> · Dane County, WI</li>
+              <li><time datetime="2026-05-24">May 24, 2026</time> · Dane County, WI</li>
+              <li><time datetime="2026-05-24">May 24, 2026</time> · Dane County, WI</li>
+            </ul>
+          </li>
+          <li data-bird-name="Sandhill Crane">
+            <strong>Sandhill Crane</strong>
+            <ul>
+              <li><time datetime="2026-04-04">Apr 4, 2026</time> · Dane County, WI</li>
+            </ul>
+          </li>
+          <li data-bird-name="Song Sparrow">
+            <strong>Song Sparrow</strong>
+            <ul>
+              <li><time datetime="2026-03-01">Mar 1, 2026</time> · Arapahoe County, CO</li>
+            </ul>
+          </li>
+          <li data-bird-name="Spotted Towhee">
+            <strong>Spotted Towhee</strong>
+            <ul>
+              <li><time datetime="2026-03-08">Mar 8, 2026</time> · Denver County, CO</li>
+            </ul>
+          </li>
+          <li data-bird-name="Swamp Sparrow">
+            <strong>Swamp Sparrow</strong>
+            <ul>
+              <li><time datetime="2026-05-24">May 24, 2026</time> · Dane County, WI</li>
+            </ul>
+          </li>
+          <li data-bird-name="Townsend&#x27;s Solitaire">
+            <strong>Townsend&#x27;s Solitaire</strong>
+            <ul>
+              <li><time datetime="2026-02-14">Feb 14, 2026</time> · South Platte River Trail, Jefferson County, CO</li>
+            </ul>
+          </li>
+          <li data-bird-name="Tree Swallow">
+            <strong>Tree Swallow</strong>
+            <ul>
+              <li><time datetime="2026-05-02">May 2, 2026</time> · Dane County, WI</li>
+            </ul>
+          </li>
+          <li data-bird-name="Tufted Titmouse">
+            <strong>Tufted Titmouse</strong>
+            <ul>
+              <li><time datetime="2026-05-02">May 2, 2026</time> · Dane County, WI</li>
+            </ul>
+          </li>
+          <li data-bird-name="Turkey Vulture">
+            <strong>Turkey Vulture</strong>
+            <ul>
+              <li><time datetime="2026-05-15">May 15, 2026</time> · Dane County, WI</li>
+            </ul>
+          </li>
+          <li data-bird-name="Western Gull">
+            <strong>Western Gull</strong>
+            <ul>
+              <li><time datetime="2026-07-25">Jul 25, 2026</time> · Mission Point Park, San Diego County, CA</li>
+            </ul>
+          </li>
+          <li data-bird-name="Western Meadowlark">
+            <strong>Western Meadowlark</strong>
+            <ul>
+              <li><time datetime="2026-03-26">Mar 26, 2026</time> · Tooele County, UT</li>
+              <li><time datetime="2026-03-07">Mar 7, 2026</time> · Arapahoe County, CO</li>
+            </ul>
+          </li>
+          <li data-bird-name="White-breasted Nuthatch">
+            <strong>White-breasted Nuthatch</strong>
+            <ul>
+              <li><time datetime="2026-04-05">Apr 5, 2026</time> · Dane County, WI</li>
+            </ul>
+          </li>
+          <li data-bird-name="White-throated Sparrow">
+            <strong>White-throated Sparrow</strong>
+            <ul>
+              <li><time datetime="2026-10-11">Oct 11, 2026</time> · Dane County, WI</li>
+            </ul>
+          </li>
+          <li data-bird-name="White-winged Dove">
+            <strong>White-winged Dove</strong>
+            <ul>
+              <li><time datetime="2026-05-02">May 2, 2026</time> · Dane County, WI</li>
+            </ul>
+          </li>
+          <li data-bird-name="Wild Turkey">
+            <strong>Wild Turkey</strong>
+            <ul>
+              <li><time datetime="2026-03-08">Mar 8, 2026</time> · Jefferson County, CO</li>
+            </ul>
+          </li>
         </ul>
       </section>
       <h2><a href="/personal-projects/birding/pictures/">Kevin's Pictures</a></h2>
