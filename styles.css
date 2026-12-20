@@ -512,7 +512,6 @@ a{ color: inherit; }
   text-align: center;
   overflow-wrap: anywhere;
 }
-.book-shelf img,
 .novel-synopsis {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 220px);
@@ -530,6 +529,26 @@ a{ color: inherit; }
   }
 }
 
+.chapter-download {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .5rem 1rem;
+}
+.chapter-download a {
+  padding: .45rem .9rem;
+  border: 1px solid var(--ring);
+  border-radius: 8px;
+  background: var(--brand);
+  color: #0b0e12;
+  font-weight: 650;
+  text-decoration: none;
+}
+.chapter-download a:hover {
+  background: var(--brand-2);
+}
+
+.book-shelf img,
 .book-cover-placeholder{
   width: 100%;
   max-width: 105px;
