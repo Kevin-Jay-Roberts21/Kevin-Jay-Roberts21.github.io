@@ -43,7 +43,18 @@
         <a href="/personal-projects/cooking/" class="subnav-link">Cooking</a>
       </nav>
       <h1>Birding</h1>
-        <p class="placeholder">Projects coming soon.</p>
+      <section aria-labelledby="life-list">
+        <h2 id="life-list">Life List</h2>
+        <div class="book-search" role="search" aria-label="Bird sightings">
+          <label for="bird-search">Search birds</label>
+          <input type="search" id="bird-search" placeholder="Search by bird name" />
+          <p class="placeholder" id="bird-search-status" role="status">Sightings coming soon.</p>
+        </div>
+        <ul id="bird-sightings" aria-label="Bird sightings">
+          <!-- Add one list item per species with a data-bird-name attribute and its dated locations. -->
+        </ul>
+      </section>
+      <h2><a href="/personal-projects/birding/pictures/">Kevin's Pictures</a></h2>
     </div>
   </main>
 
@@ -52,5 +63,6 @@
   </footer>
 
   <script src="/script.js"></script>
+  <script src="/assets/bird-search.js"></script>
 </body>
 </html>
