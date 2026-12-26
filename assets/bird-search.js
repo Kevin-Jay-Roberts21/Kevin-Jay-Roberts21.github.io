@@ -3,6 +3,14 @@
   const status = document.getElementById('bird-search-status');
   const birds = [...document.querySelectorAll('#bird-photos [data-bird-name], #bird-sightings [data-bird-name]')];
 
+  const photoSpecies = new Set(
+    [...document.querySelectorAll('#bird-photos [data-bird-name]')]
+      .map(photo => photo.dataset.birdName.trim().toLowerCase())
+      .filter(Boolean)
+  );
+  const photoCount = document.getElementById('bird-photo-species-count');
+  if (photoCount) photoCount.textContent = photoSpecies.size;
+
   const photoPlaceholder = document.getElementById('bird-photos-empty');
 
   function filterBirds() {
@@ -16,7 +24,7 @@
       bird.hidden = !visible;
       if (visible) matches++;
     }
-    if (photoPlaceholder) photoPlaceholder.hidden = query !== '';
+    if (photoPlaceholder) photoPlaceholder.hidden = photoSpecies.size > 0 || query !== '';
     status.textContent = matches ? '' : 'No matching birds.';
   }
 
